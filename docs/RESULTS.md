@@ -386,7 +386,7 @@ turn numbers were all exchanged for ours; nothing else. Both ran on the same RTX
 | with inputs from pelurus | 25,000 | 60.4 | 84.9 | 6.0 |
 | *scrollturns' own runs, two seeds ¹* | 25,000 | 70.5, 70.2 | 91.8, 91.7 | 1.4 |
 | *FR20, the team's fit with hand annotation* | | 60.0 | 88.0 | 1.1 |
-| *[WrapLink](https://github.com/chnclsr/wraplink) (31 Dec), rays and strips made from villa's sheet graph, two seeds, by its own scores* | 40,000 | 60.5, 59.9 | 86.5, 86.3 | 0.7 |
+| *[WrapLink](https://github.com/chnclsr/wraplink) (31 Dec), rays and strips made from villa's sheet graph, two seeds, by its own scores (fitted on slices 1600–4700 alone 63.0 / 88.7)* | 40,000 | 60.5, 59.9 | 86.5, 86.3 | 0.7 |
 
 **Worse, clearly:** −10.1 points [−11.8, −8.4] within a quarter of a winding and −6.9 [−8.1, −5.8] within a half, on 49 of the 51 lines. The claim that we had
 written down for this test, better than the best fit without annotation, is not met.
@@ -1496,7 +1496,8 @@ Paired, sheet graph with the right sign − pelurus:
   probably ahead.
 - **The sign decides, and the program leaves it open.** Its first step makes the signs of connected tiles agree, but whether the phase
   then grows outwards or inwards hangs on one of them. AndreasHad04 reported that on 20 December and offers a repair of that step
-  ([villa #3077](https://github.com/ScrollPrize/villa/pull/3077)). scrollturns had run both signs on PHerc. 332: there the program's own
+  ([villa #3077](https://github.com/ScrollPrize/villa/pull/3077)): it settles the direction of the phase that is stored there, but hands the sheet graph the old
+  signs, so that the graph stays as it is. scrollturns had run both signs on PHerc. 332: there the program's own
   choice was right, and with the other one 14 % of the points on the hand lines lay within a quarter turn
   ([its evaluation](https://github.com/NikhilGogu/scrollturns/tree/main/evaluation)). The sheet graph asks for one winding more on the upper side of the
   half plane θ = 0 than on the lower one wherever a sheet crosses it, whichever way the scroll is wound. On an ACW scroll such as
@@ -1505,14 +1506,16 @@ Paired, sheet graph with the right sign − pelurus:
   inwards: 70.6 and 75.5 % of the points of its two slabs were within half a winding, and 85.0 and 87.5 % after we had turned the sign of
   every tile.
 - **It can be told without a key.** The energy that the graph prints last (`E=`) is lower with the right sign: 3.5 against 4.6 million in
-  the lower block, 7.3 against 8.4 in the upper one. One of our AI reviewers ran 15 made-up scrolls of both senses with both signs, and the lower energy
+  the lower block, 7.3 against 8.4 in the upper one. Others had seen much the same: scrollturns (25 December) that the shares which
+  the program prints are better with the right sign, and cohomowind (22 December) tells the sense of a scroll by the lower of two energies of its own graph. One of our AI reviewers ran 15 made-up scrolls of both senses with both signs, and the lower energy
   was the right one each time; in five of them the wrong sign did no harm, because the solver had undone every link at the half plane. In
   the finished field the count goes on across that half plane, as the spiral must, at 96 and 95 % of the places with the right sign and
   at none with the wrong one; `pelurus import` measures this. We chose the sign of each block after scoring both, which gives the program
   the better of its two answers. The energy leads to the same choice. CW scrolls had been tried only made up by then; PHerc. 1203, which we ran later with both signs, is a real one (below).
-  A pull request of 31 December ([villa #3241](https://github.com/ScrollPrize/villa/pull/3241), by chnclsr) builds this choice into the program. By its own table the sign that
-  the program uses now was the wrong one on slices 1600–4700 of PHerc. 332 and on another block of PHerc. 139 (slices 2808–3192), and the right one on
-  a block of Scroll 1. We have not run it.
+  An open pull request of 31 December ([villa #3241](https://github.com/ScrollPrize/villa/pull/3241), by chnclsr, who found this independently of us) makes the same
+  choice inside the program: it solves the graph with both signs of the jump at the half plane and keeps the one with the lower energy. By its own table the sign
+  that the program uses now was the wrong one on slices 1600–4700 of PHerc. 332 and on another block of PHerc. 139 (slices 2808–3192), and the right one on
+  a block of Scroll 1. In scrollturns' run of nearly the same slices of PHerc. 332 it had been the right one, so it can differ from run to run. We have not run #3241.
 - **What all of them leave over.** Where pelurus has a wrong number on the key, the sheet graph gives the same one at four points of five.
   Where pelurus is empty, the graph is right at 72 %. At 7.5 % of all points pelurus, the sheet graph, VOLUTA and sheetwalk are all
   wrong or empty, and at 6.5 % all four give the same wrong number.
@@ -1520,7 +1523,8 @@ Paired, sheet graph with the right sign − pelurus:
   numbers and a shell for villa's fitter, and to one surface per winding. `infer_volume.py` also writes small surfaces, which we switched
   off: those of every cube, numbered within that cube. We found no program in villa that makes rays, turn numbers or whole windings from
   the solved field. So [`pelurus import`](USAGE.md#with-villas-own-field) now takes the sheet graph's field in. Others carry it on
-  as well: scrollturns cut whole turns from it before us, for its comparison on PHerc. 332, and [WrapLink](https://github.com/chnclsr/wraplink) (chnclsr, published on
+  as well: [fiber-sheet](https://github.com/jeff-j-chen/fiber-sheet) (jeff-j-chen, code of 21 December) cuts single windings from it,
+  scrollturns cut whole turns from it before us, for its comparison on PHerc. 332, and [WrapLink](https://github.com/chnclsr/wraplink) (chnclsr, published on
   31 December) makes rays and strips for villa's fitter from it. By its own scores its fits of the whole of PHerc. 332 have as many points of the hand-drawn lines
   within ± ¼ winding as the team's fit with hand annotation, 60 %, and within ± ½ 86 against 88 % ([test 3](#3-pherc-332-hand-drawn-lines)).
 - **What it gives when it is carried on.** Its surfaces, cut by `pelurus surfaces`, are the best we have scored on the ATLAS patches of

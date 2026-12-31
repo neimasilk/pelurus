@@ -249,10 +249,13 @@ did not find.
 | who | from what, and how |
 |---|---|
 | [scroll-interferometry](https://github.com/ianonuska/scroll-interferometry) (ianonuska, Aug 2026) | the phase of the scan itself, one slice or five at a time, convex least squares |
-| [winding-field](https://github.com/LimeGS/winding-field) (LimeGS, since Oct 2026) | fibres and the model's surfaces, squared costs, some of them one-sided; in December [one for all of PHerc. 1447](https://huggingface.co/datasets/LimeGS/PHerc.1447-winding-field) from this model alone |
+| [winding-field](https://github.com/LimeGS/winding-field) (LimeGS, since Oct 2026) | fibres and the model's surfaces, squared costs, some of them one-sided; in December [two for all of PHerc. 1447](https://huggingface.co/datasets/LimeGS/PHerc.1447-winding-field), one from this model alone and one with fibres |
+| [vesuvius-phase-field-winding](https://github.com/7jycwjmbfn-eng/vesuvius-phase-field-winding) (7jycwjmbfn-eng, 8 Oct 2026) | the phase from a network of its own, unwrapped tile by tile, whole numbers between the tiles at the least absolute cost; its surfaces are level sets of the field |
 | [winding-auto](https://github.com/Doreen1113/winding-auto) (Doreen1113, Nov 2026) | surface predictions, slice by slice, least squares |
+| [HercUnwrap](https://github.com/jimmylomro/hercUNet/blob/main/docs/hercunwrap.md) (jimmylomro, Nov 2026) | a field of its own, whose solver is not public; it cuts every winding out of it, or out of a field by somebody else, as a surface |
 | villa's `infer_volume.py` (Dec 2026) | this model, with a sign and an offset for each tile, or with whole numbers from a minimum cut between pieces of sheet (`sheet_graph_sync.py`); `infer_v15.py` (31 Dec 2026) for models of its next architecture, with a sign and a whole number for each tile |
 | [windsync](https://github.com/mevlanayalcin/vesuvius-windsync) (mevlanayalcin, Dec 2026) | this model, a Poisson equation |
+| [fiber-sheet](https://github.com/jeff-j-chen/fiber-sheet) (jeff-j-chen, 21 and 30 Dec 2026) | this model: a field put together with the solver of villa's sheet graph, and for one loose piece of PHerc. 9B a Poisson equation on the slope of the phase |
 | [VOLUTA](https://github.com/AndreasHad04/pherc139-unrolled) (AndreasHad04, Dec 2026) | this model, all steps of a whole scroll solved together, on points of the sheets instead of a grid |
 | [max-public](https://github.com/SuperOptimizer/max-public) (SuperOptimizer, `tools/uw/uwfield.c`, 25 Dec 2026) | this model, symmetric L1 |
 | [max](https://github.com/SuperOptimizer/max) (SuperOptimizer, `tools/uw/uwvol.c`, 31 Dec 2026) | the votes of this model and the strip that max-unroll has unrolled, the holes filled by a spline |
@@ -275,7 +278,7 @@ and solves the numbers of millions of small patches at once, with least absolute
 villa's fitter without an earlier fit. By its own tables its surfaces are ahead of scrollturns' on the hand-drawn lines of PHerc. 332, and
 scrollturns' count is ahead of its own there.
 
-**Absolute costs** for winding numbers on a graph: winding-sync (abundantjoe, July 2026), scrolls (tf-kelly, Oct), sheetfit (mstege,
+**Absolute costs** for winding numbers on a graph: winding-sync (abundantjoe, July 2026), scrolls (tf-kelly, Oct), vesuvius-phase-field-winding (Oct), sheetfit (mstege,
 Nov), villa's `vc_wgraph` (Nov), HoloLock (HassamGani, Dec), turncount (YKZidan, Dec), jury (RaduGoga, Dec), TurnLinks and Monograph.
 
 **The asymmetric penalty.** Phase unwrapping has priced positive and negative corrections differently since at least Carballo &
@@ -326,25 +329,26 @@ Dec 2026; it takes the grey values along the normal as well, on the surfaces of 
 PHerc. 332 (29 Dec), with a small network that has learned from hand fibres, and **rollcall** (passhatk, 30 Dec), which moves the windings of a finished fit.
 
 **The CT enlarged 1.5 times:** **max-public** (24 Dec 2026) and **scrollturns** (25 Dec 2026). A pull request to villa ([#3236](https://github.com/ScrollPrize/villa/pull/3236),
-AndreasHad04, 31 Dec, closed the same day) read every tile at three sizes of the scan and kept the middle value.
+AndreasHad04, 31 Dec, closed by its author the same day) went the other way: it read every tile at the scan's own size and shrunk to 0.85 and 0.75 of it, and kept the middle value.
 
 **Rays that are cut where the count is unsure:** **scrollturns** (25 Dec 2026) breaks its rays where the count jumps and leaves out the
 passages it is not sure of. Ours are cut where the coherence with the scan is low and, like theirs, where the count jumps.
 
-**Whole windings out of villa's own dense field,** which `pelurus import` leads to: **scrollturns** made them on PHerc. 332, for its
-comparison with the team's program. villa's `fast_multiseam_engine.py` (Dec 2026) traces whole turns from the same model's single tiles, not from
+**Whole windings out of villa's own dense field,** which `pelurus import` leads to: **fiber-sheet** (code of 21 Dec 2026) cuts single windings from it, and **scrollturns** made whole turns on
+PHerc. 332, for its comparison with the team's program. villa's `fast_multiseam_engine.py` (Dec 2026) traces whole turns from the same model's single tiles, not from
 that field: slab by slab (its own example is 160 slices 57 µm apart), and it can save one line per turn and slice. We have not run it.
 
 **Fitter inputs out of that field,** as `pelurus import` and `pelurus inputs` make them: [WrapLink](https://github.com/chnclsr/wraplink) (chnclsr, 31 Dec 2026) makes rays from it, filtered by a small
-network of its own, and strips of one winding round the scroll and along it.
+network of its own, and strips that stay on one sheet (`same_windings`): round the scroll, some for more than a whole turn, and along it.
 
-**Winding numbers of one's own making for the official fitter:** **windings** (SirProdigle, 7 Dec 2026), **sheetlock-unwrap** (stantheman0128,
+**Winding numbers of one's own making for the official fitter:** **vesuvius-phase-field-winding** (8 Oct 2026), **vesuvius-spiral-chains** (CanadaApollo6, 28 Oct), **windings** (SirProdigle, 7 Dec), **sheetlock-unwrap** (stantheman0128,
 9 Dec), **wsm-winding-constraints-0332**
 (TAUIL-Abd-Elilah, 13 Dec), **HoloLock** (HassamGani, 19 Dec), the S4 recipe of LynnHenry (21 Dec), **wsm-v3-bridge** (ToukoUrsin,
 22 Dec), **windcon**, **windsync**, **scrollturns**, **spiral-fit-repair**, **sheetwalk**, **sheetvote**, **sheetstack**,
 **turncount**, **OneSheet** (praysimanjuntak, `link_windings.py`, on the count of **lattice-unroll**), **TurnLinks**, **Monograph**, **SpiraFolia**, **DETOUR**, **AxWraps**, **gyre** (conjfrnk, 29 Dec: turns counted between points of the scan, without this model),
-**PatchTies** (mikulrai, 30 Dec: turns counted between checked patches, from fields that the team publishes) and **WrapLink**; without this model also
-**windcert** (Raj037, 18 Dec), **cohomowind** (ybkim95, 22 Dec), **sheet-guard** (archie-fox, 22 Dec) and **layercount** (arandomhooman, 25 Dec). There are more.
+**PatchTies** (mikulrai, 30 Dec: turns counted between checked patches, from fields that the team publishes); without this model also
+**windcert** (Raj037, 18 Dec), **cohomowind** (ybkim95, 22 Dec), **sheet-guard** (archie-fox, 22 Dec, between finished surfaces that lie next to each other),
+**wraplink** (rotem4997, 24 Dec, not the one above) and **layercount** (arandomhooman, 25 Dec). There are more.
 
 What we have not found elsewhere, as of 31 December 2026: solving a dense field straight from the slope of this model's phase, in one convex problem with the
 asymmetric penalty along the normal and an absolute penalty along the sheet, with the conditional target `T`, by ADMM and
