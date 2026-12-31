@@ -1,0 +1,45 @@
+score_key.py, slab by slab, a point without a value is wrong.
+
+== slab 4992
+pelurus                        88.9     79.6     73.9     70.6     73.6     88.6
+fitter thin, model's rays      89.5     77.6     68.1     64.8     45.3     73.6
+fitter thin, our rays          89.8     80.4     73.0     67.3     58.3     84.3
+fitter thick, model's rays     90.0     79.0     70.5     66.0     50.3     77.0
+fitter thick, our rays         90.3     81.0     73.8     68.5     60.2     85.7
+pelurus, price 1               89.1     80.0     74.6     71.3     79.9     88.6
+sheetwalk, nearest             88.9     81.3     75.8     71.2     88.8     88.8
+VOLUTA, nearest                90.1     82.5     76.8     73.5     89.7     89.7
+VOLUTA, between                90.3     81.5     75.6     72.3     78.7     89.8
+
+== slab 5376
+pelurus                        89.1     82.1     76.7     74.1     74.6     89.7
+fitter thin, model's rays      90.2     80.6     73.1     68.6     54.4     81.8
+fitter thin, our rays          89.6     82.6     75.2     70.6     52.6     82.3
+fitter thick, model's rays     90.9     82.3     74.7     70.9     53.4     82.5
+fitter thick, our rays         90.1     83.2     76.6     72.6     59.5     86.3
+pelurus, price 1               89.3     82.6     77.8     75.1     81.9     90.1
+sheetwalk, nearest             88.4     83.3     79.1     75.1     90.1     90.1
+VOLUTA, nearest                89.9     84.8     80.3     77.1     91.2     91.2
+VOLUTA, between                89.9     83.7     78.9     76.1     79.7     91.0
+
+== slab 7104
+pelurus                        84.6     73.1     70.2     71.5     70.2     85.0
+fitter thin, model's rays      84.2     65.9     51.6     40.9     19.8     35.4
+fitter thin, our rays          83.6     70.0     66.2     65.3     19.3     38.8
+fitter thick, model's rays     85.6     70.1     56.4     46.3     28.4     49.3
+fitter thick, our rays         84.8     72.6     69.3     70.6     36.8     68.7
+pelurus, price 1               85.2     71.5     54.8     41.7     36.5     60.0
+sheetwalk, nearest             79.6     70.6     68.9     69.9     83.1     83.1
+VOLUTA, nearest                82.8     74.4     71.8     73.5     85.8     85.8
+VOLUTA, between                84.5     73.0     69.7     72.6     68.3     85.8
+
+== slab 7488
+pelurus                        87.0     77.5     72.7     76.1     72.6     87.7
+fitter thin, model's rays      84.9     70.7     57.5     52.7     10.2     20.2
+fitter thin, our rays          84.7     72.7     66.0     64.2     23.6     38.5
+fitter thick, model's rays     87.7     75.5     61.9     53.2     24.7     42.8
+fitter thick, our rays         87.2     77.5     72.9     76.2     37.9     73.3
+pelurus, price 1               87.5     75.9     59.5     47.7     45.2     63.4
+sheetwalk, nearest             81.4     74.9     72.7     75.4     85.8     85.8
+VOLUTA, nearest                84.8     79.3     76.9     79.6     88.7     88.7
+VOLUTA, between                86.2     77.7     74.6     78.0     71.7     88.9

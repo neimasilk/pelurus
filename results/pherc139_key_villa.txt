@@ -1,0 +1,97 @@
+score_key.py, four slabs of PHerc. 139 (4992, 5376, 7104, 7488): villa's own dense field, commit c8f498097, model v3. The slabs lie in two blocks that were computed on their own, 4608-5807 and 6912-8111. Right sign: as it runs in the first block, every tile's sign turned in the second. With the wrong sign the half plane theta = 0 can be read either way; shown is the reading that suits villa better. Sectors of 60 degrees.
+
+== all four, a point without a value is wrong
+                            pairs 1      2-5      6-9    10-15   in 1/4   in 1/2
+pelurus                        87.4     78.1     73.4     73.1     72.7     87.7
+infer_volume, defaults         88.3     74.0     62.1     54.1     46.3     66.5
+sheet graph, as it runs        86.6     76.5     72.5     72.6     71.6     81.4
+sheet graph, signs turned      86.7     76.5     71.6     69.9     64.7     74.2
+sheet graph, right sign        87.4     78.6     75.1     75.0     77.4     88.0
+pelurus - infer_volume, defaults
+   pairs 1 -0.9 [-3.3, +1.4]   2-5 +4.1 [+0.3, +7.9]   6-9 +11.2 [+7.1, +15.3]   10-15 +19.0 [+10.6, +27.4]   in 1/4 +26.4 [+16.5, +36.4]   in 1/2 +21.2 [+11.3, +31.1]
+pelurus - sheet graph, as it runs
+   pairs 1 +0.8 [-1.7, +3.3]   2-5 +1.6 [-2.4, +5.6]   6-9 +0.9 [-3.5, +5.3]   10-15 +0.5 [-4.2, +5.1]   in 1/4 +1.1 [-8.1, +10.3]   in 1/2 +6.3 [-6.6, +19.2]
+pelurus - sheet graph, signs turned
+   pairs 1 +0.7 [-0.7, +2.0]   2-5 +1.5 [-0.8, +3.9]   6-9 +1.8 [-3.7, +7.3]   10-15 +3.2 [-3.8, +10.1]   in 1/4 +8.0 [-8.4, +24.4]   in 1/2 +13.6 [-3.7, +30.8]
+pelurus - sheet graph, right sign
+   pairs 1 +0.1 [-1.6, +1.7]   2-5 -0.5 [-1.9, +0.9]   6-9 -1.7 [-2.8, -0.7]   10-15 -2.0 [-3.2, -0.8]   in 1/4 -4.7 [-6.6, -2.8]   in 1/2 -0.3 [-1.2, +0.6]
+
+== the same, common points of each pair
+                            pairs 1      2-5      6-9    10-15   in 1/4   in 1/2
+pelurus                        90.7     81.2     76.1     75.2     74.3     89.6
+infer_volume, defaults         89.5     75.2     63.3     54.6     46.8     67.2
+sheet graph, as it runs        87.5     77.5     73.5     73.0     72.1     82.0
+sheet graph, signs turned      87.6     77.4     72.4     70.3     65.1     74.6
+sheet graph, right sign        88.2     79.5     76.1     75.4     77.9     88.6
+pelurus - infer_volume, defaults
+   pairs 1 +1.2 [+0.0, +2.3]   2-5 +6.1 [+3.1, +9.1]   6-9 +13.1 [+8.9, +17.2]   10-15 +20.8 [+12.3, +29.2]   in 1/4 +27.4 [+17.4, +37.4]   in 1/2 +22.3 [+12.4, +32.2]
+pelurus - sheet graph, as it runs
+   pairs 1 +3.3 [+0.8, +5.8]   2-5 +3.8 [-0.4, +8.0]   6-9 +2.8 [-1.7, +7.3]   10-15 +2.4 [-2.2, +7.0]   in 1/4 +2.1 [-7.1, +11.3]   in 1/2 +7.6 [-5.3, +20.5]
+pelurus - sheet graph, signs turned
+   pairs 1 +3.1 [+2.0, +4.3]   2-5 +3.8 [+1.6, +6.0]   6-9 +3.8 [-2.0, +9.5]   10-15 +5.0 [-2.3, +12.3]   in 1/4 +9.0 [-8.0, +25.9]   in 1/2 +14.8 [-3.2, +32.9]
+pelurus - sheet graph, right sign
+   pairs 1 +2.5 [+1.1, +3.9]   2-5 +1.8 [+1.0, +2.5]   6-9 +0.2 [-0.4, +0.9]   10-15 -0.1 [-0.8, +0.7]   in 1/4 -3.7 [-5.5, -1.9]   in 1/2 +1.0 [+0.3, +1.7]
+
+== the sheet graph against the others, a point without a value is wrong
+                            pairs 1      2-5      6-9    10-15   in 1/4   in 1/2
+sheet graph, right sign        87.4     78.6     75.1     75.0     77.4     88.0
+pelurus with lock-in           87.4     78.2     74.1     73.8     76.2     87.7
+VOLUTA, between                87.7     79.0     74.7     74.7     74.6     88.9
+VOLUTA, nearest                86.9     80.2     76.5     75.9     88.9     88.9
+sheetwalk, nearest             84.6     77.5     74.1     72.9     87.0     87.0
+sheet graph, right sign - pelurus with lock-in
+   pairs 1 -0.0 [-1.6, +1.6]   2-5 +0.4 [-0.8, +1.5]   6-9 +1.0 [+0.2, +1.9]   10-15 +1.2 [+0.3, +2.1]   in 1/4 +1.2 [+0.3, +2.2]   in 1/2 +0.3 [-0.5, +1.1]
+sheet graph, right sign - VOLUTA, between
+   pairs 1 -0.4 [-2.5, +1.8]   2-5 -0.4 [-2.5, +1.6]   6-9 +0.4 [-0.9, +1.7]   10-15 +0.3 [-1.3, +2.0]   in 1/4 +2.8 [+0.8, +4.9]   in 1/2 -0.8 [-2.2, +0.6]
+sheet graph, right sign - VOLUTA, nearest
+   pairs 1 +0.4 [-0.8, +1.7]   2-5 -1.7 [-3.5, +0.1]   6-9 -1.3 [-2.9, +0.2]   10-15 -0.9 [-2.6, +0.9]   in 1/4 -11.4 [-14.5, -8.3]   in 1/2 -0.8 [-1.9, +0.2]
+sheet graph, right sign - sheetwalk, nearest
+   pairs 1 +2.8 [+1.3, +4.3]   2-5 +1.0 [-1.3, +3.3]   6-9 +1.0 [-1.1, +3.0]   10-15 +2.1 [-0.0, +4.3]   in 1/4 -9.5 [-12.8, -6.2]   in 1/2 +1.1 [-0.3, +2.5]
+
+== the same, common points of each pair
+                            pairs 1      2-5      6-9    10-15   in 1/4   in 1/2
+sheet graph, right sign        88.2     79.5     76.1     75.4     77.9     88.6
+pelurus with lock-in           90.7     81.3     76.9     76.0     77.8     89.6
+VOLUTA, between                90.2     81.4     76.9     76.4     75.7     90.2
+VOLUTA, nearest                89.3     82.7     78.7     77.6     90.2     90.2
+sheetwalk, nearest             86.1     78.9     75.5     74.2     87.7     87.7
+sheet graph, right sign - pelurus with lock-in
+   pairs 1 -2.5 [-3.9, -1.0]   2-5 -1.9 [-2.8, -1.0]   6-9 -1.0 [-2.0, +0.1]   10-15 -0.7 [-1.4, -0.1]   in 1/4 +0.1 [-0.5, +0.8]   in 1/2 -1.0 [-1.6, -0.4]
+sheet graph, right sign - VOLUTA, between
+   pairs 1 -1.7 [-3.4, -0.1]   2-5 -1.7 [-3.4, +0.0]   6-9 -0.7 [-1.7, +0.3]   10-15 -0.8 [-1.9, +0.4]   in 1/4 +2.5 [+0.4, +4.5]   in 1/2 -1.5 [-2.8, -0.2]
+sheet graph, right sign - VOLUTA, nearest
+   pairs 1 -0.9 [-1.5, -0.3]   2-5 -3.0 [-4.4, -1.5]   6-9 -2.5 [-3.7, -1.2]   10-15 -2.0 [-3.3, -0.7]   in 1/4 -12.0 [-15.1, -8.9]   in 1/2 -1.5 [-2.4, -0.7]
+sheet graph, right sign - sheetwalk, nearest
+   pairs 1 +2.1 [+0.5, +3.6]   2-5 +0.5 [-1.8, +2.8]   6-9 +0.5 [-1.4, +2.3]   10-15 +1.3 [-0.6, +3.3]   in 1/4 -9.7 [-12.9, -6.5]   in 1/2 +0.8 [-0.6, +2.2]
+
+== slab 4992, a point without a value is wrong
+                            pairs 1      2-5      6-9    10-15   in 1/4   in 1/2
+pelurus                        88.9     79.6     73.9     70.6     73.6     88.6
+infer_volume, defaults         90.1     77.4     68.8     64.8     60.3     80.4
+sheet graph, as it runs        90.0     80.3     75.7     72.3     80.4     88.8
+sheet graph, signs turned      88.6     75.6     68.6     62.4     56.2     62.3
+sheet graph, right sign        90.0     80.3     75.7     72.3     80.4     88.8
+
+== slab 5376, a point without a value is wrong
+                            pairs 1      2-5      6-9    10-15   in 1/4   in 1/2
+pelurus                        89.1     82.1     76.7     74.1     74.6     89.7
+infer_volume, defaults         90.6     79.8     72.9     69.5     64.3     83.9
+sheet graph, as it runs        90.3     83.1     79.2     76.6     82.2     90.8
+sheet graph, signs turned      89.3     79.7     72.1     65.9     55.6     61.9
+sheet graph, right sign        90.3     83.1     79.2     76.6     82.2     90.8
+
+== slab 7104, a point without a value is wrong
+                            pairs 1      2-5      6-9    10-15   in 1/4   in 1/2
+pelurus                        84.6     73.1     70.2     71.5     70.2     85.0
+infer_volume, defaults         85.6     68.3     52.4     39.5     29.0     47.8
+sheet graph, as it runs        82.3     69.0     65.4     68.3     59.7     70.6
+sheet graph, signs turned      83.8     73.4     71.3     73.3     72.6     85.0
+sheet graph, right sign        83.8     73.4     71.3     73.3     72.6     85.0
+
+== slab 7488, a point without a value is wrong
+                            pairs 1      2-5      6-9    10-15   in 1/4   in 1/2
+pelurus                        87.0     77.5     72.7     76.1     72.6     87.7
+infer_volume, defaults         87.1     70.4     54.4     42.5     31.6     54.1
+sheet graph, as it runs        83.8     73.6     69.8     73.3     64.2     75.5
+sheet graph, signs turned      85.3     77.4     74.2     78.1     74.7     87.5
+sheet graph, right sign        85.3     77.4     74.2     78.1     74.7     87.5

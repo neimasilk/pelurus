@@ -1,0 +1,44 @@
+Test 6, "Do neighbouring sheets get different numbers?": what our own scripts printed. They are not in this repository.
+
+1. Double numbers in our own field, at the points of the ATLAS-15k patches, in per cent of the points at which the field has a value
+
+   before the tie   the field as it was solved, not aligned
+   nearest sheet    every tile moved onto the nearest predicted sheet, without the whole numbers of step 2 in METHOD.md
+   tied             the field that was judged (`--anchor`)
+
+   right     the whole number is the one that most of the patch has
+   near      what is left over is less than a quarter of a winding
+   double    the neighbouring sheet, 0.75 to 1.5 windings further across the sheets in the field before the tie, has the same number after it, or one
+             in the wrong order
+
+                                       right    near   right and near   double   right and not double
+   PHerc. 1545, slices 8000-9499 (139,787 points)
+      before the tie                    91.0    56.6        55.2           0.0          91.0
+      nearest sheet                     90.6    92.6        85.9           0.0          90.6
+      tied                              94.5    92.6        89.7          17.4          78.7
+   PHerc. 1203, slices 6000-7499 (151,349 points)
+      before the tie                    89.3    46.9        45.5           0.0          89.3
+      nearest sheet                     91.5    94.2        87.3           0.0          91.5
+      tied                              97.0    94.2        92.5           9.3          88.0
+   PHerc. 826, slices 6000-7499 (101,439 points; read later than the two above)
+      before the tie                    89.4    56.0        54.3           0.0          89.4
+      nearest sheet                     88.7    89.8        81.9           0.0          88.7
+      tied                              89.9    89.8        83.0           9.4          82.3
+   PHerc. 1447, slices 4000-5499 (221,114 points; read later than the two above)
+      before the tie                    98.0    64.7        64.1           0.0          98.0
+      nearest sheet                     98.0    97.7        96.5           0.0          98.0
+      tied                              98.7    97.7        97.2           1.3          97.5
+   PHerc. 125, slices 8000-9499 (development)
+      before the tie                    89.6    47.8        46.5           0.0          89.6
+      nearest sheet                     87.8    93.7        83.5           0.0          87.8
+      tied                              95.2    93.7        90.3          14.1          82.8
+
+2. Too many numbers: pairs of patches that face each other, in the right order, with less than 7 voxels for each number between them, in per cent of
+   the pairs in the right order (the pairs are those of neighbours/*.csv)
+
+                                     pelurus   sheetwalk   max-unroll
+   PHerc. 1545, slices 8000-9499        2.4        0.5          0.6
+   PHerc. 1203, slices 6000-7499        2.6        1.5          1.6
+   PHerc. 826, slices 6000-7499         2.9        3.9          0.9
+   PHerc. 1447, slices 4000-5499        0.7        0.4          0.7
+   PHerc. 125, slices 8000-9499         1.9        0.9          0.8

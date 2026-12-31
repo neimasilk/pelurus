@@ -1,0 +1,86 @@
+{
+ "PHerc1545": {
+  "the rays of our fit": {
+   "rays": 96419,
+   "crossings": 2331765,
+   "1-4 crossings apart": {
+    "pairs": 8327653,
+    "differ_percent": 32.21
+   },
+   "5-9 crossings apart": {
+    "pairs": 8261096,
+    "differ_percent": 51.77
+   },
+   "10-14 crossings apart": {
+    "pairs": 5966665,
+    "differ_percent": 64.68
+   },
+   "15-19 crossings apart": {
+    "pairs": 3871497,
+    "differ_percent": 72.87
+   }
+  },
+  "the count tied with --anchor, at the same places": {
+   "rays": 96419,
+   "crossings": 2331765,
+   "1-4 crossings apart": {
+    "pairs": 8326572,
+    "differ_percent": 38.35
+   },
+   "5-9 crossings apart": {
+    "pairs": 8259813,
+    "differ_percent": 57.46
+   },
+   "10-14 crossings apart": {
+    "pairs": 5965529,
+    "differ_percent": 69.17
+   },
+   "15-19 crossings apart": {
+    "pairs": 3870610,
+    "differ_percent": 77.35
+   }
+  }
+ },
+ "PHerc1203": {
+  "the rays of our fit": {
+   "rays": 115544,
+   "crossings": 2886903,
+   "1-4 crossings apart": {
+    "pairs": 10345080,
+    "differ_percent": 28.54
+   },
+   "5-9 crossings apart": {
+    "pairs": 10342889,
+    "differ_percent": 47.67
+   },
+   "10-14 crossings apart": {
+    "pairs": 7526920,
+    "differ_percent": 59.66
+   },
+   "15-19 crossings apart": {
+    "pairs": 4897402,
+    "differ_percent": 67.34
+   }
+  },
+  "the count tied with --anchor, at the same places": {
+   "rays": 115544,
+   "crossings": 2886903,
+   "1-4 crossings apart": {
+    "pairs": 10344764,
+    "differ_percent": 34.39
+   },
+   "5-9 crossings apart": {
+    "pairs": 10342504,
+    "differ_percent": 53.86
+   },
+   "10-14 crossings apart": {
+    "pairs": 7526569,
+    "differ_percent": 64.0
+   },
+   "15-19 crossings apart": {
+    "pairs": 4897139,
+    "differ_percent": 73.48
+   }
+  }
+ }
+}

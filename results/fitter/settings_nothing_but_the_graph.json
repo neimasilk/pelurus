@@ -1,0 +1,30 @@
+{
+ "PHerc1545": {
+  "z_begin": 8000,
+  "z_end": 9500,
+  "dense_spacing_mode": "winding_model",
+  "model_flow_bounds_radius": 3500,
+  "sample_count_relative_winding_pcls": 500,
+  "loss_weight_unattached_pcl_dt": 0,
+  "input_use_normals": true,
+  "input_use_gradient_magnitude": false,
+  "input_use_verified_patches": true,
+  "input_use_tracks": false,
+  "input_use_fibers": false,
+  "input_use_fiber_directions": false,
+  "input_use_winding_inference": true,
+  "input_use_outer_shell": true,
+  "input_use_pcl_absolute": true,
+  "input_use_pcl_relative": false,
+  "input_use_pcl_same_winding": false,
+  "sample_count_winding_model_relative_pairs": 96000,
+  "sample_count_winding_model_density_pairs": 96000,
+  "loss_weight_dense_spacing": 24.0,
+  "loss_weight_dense_spacing_density": 24.0,
+  "loss_weight_shell_outer": 0.0,
+  "input_use_pcl_drawn_control_points": false,
+  "sample_count_absolute_winding_pcls": 500,
+  "optimizer_random_seed": 1,
+  "optimizer_num_training_steps": 30000
+ }
+}
