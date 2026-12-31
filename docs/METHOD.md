@@ -341,13 +341,13 @@ that field: slab by slab (its own example is 160 slices 57 µm apart), and it ca
 **Fitter inputs out of that field,** as `pelurus import` and `pelurus inputs` make them: [WrapLink](https://github.com/chnclsr/wraplink) (chnclsr, 31 Dec 2026) makes rays from it, filtered by a small
 network of its own, and strips that stay on one sheet (`same_windings`): round the scroll, some for more than a whole turn, and along it.
 
-**Winding numbers of one's own making for the official fitter:** **vesuvius-phase-field-winding** (8 Oct 2026), **vesuvius-spiral-chains** (CanadaApollo6, 28 Oct), **windings** (SirProdigle, 7 Dec), **sheetlock-unwrap** (stantheman0128,
+**Winding numbers of one's own making for the official fitter:** **windings** (SirProdigle, 7 Dec 2026), **sheetlock-unwrap** (stantheman0128,
 9 Dec), **wsm-winding-constraints-0332**
 (TAUIL-Abd-Elilah, 13 Dec), **HoloLock** (HassamGani, 19 Dec), the S4 recipe of LynnHenry (21 Dec), **wsm-v3-bridge** (ToukoUrsin,
 22 Dec), **windcon**, **windsync**, **scrollturns**, **spiral-fit-repair**, **sheetwalk**, **sheetvote**, **sheetstack**,
 **turncount**, **OneSheet** (praysimanjuntak, `link_windings.py`, on the count of **lattice-unroll**), **TurnLinks**, **Monograph**, **SpiraFolia**, **DETOUR**, **AxWraps**, **gyre** (conjfrnk, 29 Dec: turns counted between points of the scan, without this model),
 **PatchTies** (mikulrai, 30 Dec: turns counted between checked patches, from fields that the team publishes); without this model also
-**windcert** (Raj037, 18 Dec), **cohomowind** (ybkim95, 22 Dec), **sheet-guard** (archie-fox, 22 Dec, between finished surfaces that lie next to each other),
+**vesuvius-phase-field-winding** (8 Oct), **vesuvius-spiral-chains** (CanadaApollo6, 28 Oct), **windcert** (Raj037, 18 Dec), **cohomowind** (ybkim95, 22 Dec), **sheet-guard** (archie-fox, 22 Dec, between finished surfaces that lie next to each other),
 **wraplink** (rotem4997, 24 Dec, not the one above) and **layercount** (arandomhooman, 25 Dec). There are more.
 
 What we have not found elsewhere, as of 31 December 2026: solving a dense field straight from the slope of this model's phase, in one convex problem with the
